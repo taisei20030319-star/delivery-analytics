@@ -1,6 +1,8 @@
 import pandas as pd
 import psycopg2
 
+from db_config import get_db_config
+
 # CSV読込
 df = pd.read_csv("delivery.csv")
 
@@ -27,13 +29,7 @@ df = df[df["amount"] > 0]
 df = df[df["prefecture"].notna()]
 
 # PostgreSQL接続
-conn = psycopg2.connect(
-    host="localhost",
-    port="5432",
-    database="delivery_analytics",
-    user="postgres",
-    password=""
-)
+conn = psycopg2.connect(**get_db_config())
 
 cur = conn.cursor()
 

@@ -1,14 +1,10 @@
 import psycopg2
 import matplotlib.pyplot as plt
 
+from db_config import get_db_config
+
 # PostgreSQL接続
-conn = psycopg2.connect(
-    host="localhost",
-    port="5432",
-    database="delivery_analytics",
-    user="postgres",
-    password=""
-)
+conn = psycopg2.connect(**get_db_config())
 
 cur = conn.cursor()
 

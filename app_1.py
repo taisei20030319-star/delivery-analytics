@@ -2,13 +2,9 @@ import streamlit as st
 import pandas as pd
 import psycopg2
 
-DB_CONFIG = {
-    "host": "localhost",
-    "port": "5432",
-    "database": "delivery_analytics",
-    "user": "postgres",
-    "password": "",
-}
+from db_config import get_db_config
+
+DB_CONFIG = get_db_config()
 
 
 # ----------------------------

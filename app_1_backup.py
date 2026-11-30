@@ -2,13 +2,9 @@ import streamlit as st
 import psycopg2
 import pandas as pd
 
-conn = psycopg2.connect(
-    host="localhost",
-    port="5432",
-    database="delivery_analytics",
-    user="postgres",
-    password=""
-)
+from db_config import get_db_config
+
+conn = psycopg2.connect(**get_db_config())
 
 query = """
 SELECT
