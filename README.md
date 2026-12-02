@@ -1,4 +1,4 @@
-**Delivery Analytics**
+**#Delivery Analytics**
 
 物流データを分析家するためのWebアプリです。PostgreSQLに保存された配送データを集計し、Streamlitで可視化します。
 
