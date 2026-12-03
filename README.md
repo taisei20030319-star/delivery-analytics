@@ -1,6 +1,7 @@
 # Delivery Analytics
 
 物流データを分析家するためのWebアプリです。PostgreSQLに保存された配送データを集計し、Streamlitで可視化します。
+スクリーンショット 2026-12-03 150412.pngv
 
 ## 使用技術
 
