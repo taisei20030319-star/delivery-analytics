@@ -2,7 +2,8 @@
 
 物流データを分析家するためのWebアプリです。PostgreSQLに保存された配送データを集計し、Streamlitで可視化します。
 
-<img width="1914" height="886" alt="スクリーンショット 2026-12-03 150412" src="https://github.com/user-attachments/assets/ab13c440-8c3f-48df-8078-02c4f170f196" />
+<img width="1908" height="832" alt="image" src="https://github.com/user-attachments/assets/22a74787-49a1-476f-90e9-7ce992d3b84b" />
+
 
 
 ## 使用技術
